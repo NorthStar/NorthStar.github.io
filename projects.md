@@ -1,4 +1,13 @@
 
+# 2026 NeurIPS
+<details>
+<summary markdown="1">>
+This year I have been working on large-scale models' training and post-training.
+I am working on 1) re-thinking pretraining for safety, and 2) mechanism design for "learning privacy". Both can help models today better implement regulations.
+
+At NeurIPS I am presenting a workshop [ML for Systems](mlforsystems.org), and two workshop papers motivated through AI privacy. Find me on Saturday!
+
+</summary>
 # 2026 NYU Law: Privacy of the Mind
 <details>
 <summary markdown="1">>
