@@ -1,32 +1,6 @@
 
-# 2026 NeurIPS
-<details>
-<summary markdown="1">>
-This year I have been working on large-scale models' training and post-training.
-I am working on 1) re-thinking pretraining for safety, and 2) mechanism design for "learning privacy". Both can help models today better implement regulations.
+# Past Projects
 
-At NeurIPS I am presenting a workshop [ML for Systems](mlforsystems.org), and two workshop papers motivated through AI privacy. Find me on Saturday!
-
-</summary>
-# 2026 NYU Law: Privacy of the Mind
-<details>
-<summary markdown="1">>
-I am working on a paper with Nofar at NYU Law, where we make clear a new notion of privacy in the age of AI, grounded in both regulatory practice and computer science.
-
-Working title: <b>Privacy of the Mind: Emotional Processing, Confidentiality, and the Role of Tech and Law in AI-mediated Self</b>
-
-Talk to us about your thoughts!
-
-</summary>
-
-Having a chatbot mold their responses to you, ground you, fill in the blank, or otherwise reflect back your thoughts and feelings may sound dreary to some privacy scholars, but it is a force unstoppable. People increasingly use ChatGPT for emotional processing. This self-introspective process externalizes inner voice and outsources inner work, which until recently cannot be explicitly completed without the use of traditional instruments like personal diaries, trusted friends, or modern psychotherapists. Such an intimate activity is not always an individualistic endeavor, however, as institutions where we share our own intimate thoughts abound: confessions, circles, AA-meetings. What distinguishes diaries, friends, and therapists apart is a lack of intrusion of the Other. We may expect inner voice, when externalized, to still preserve a lack of judgment that allows for the flow of emotional expression.
-
-The widespread use of ChatGPT for emotional processing therefore may hint at a privacy relevance unseen before. We ask, is this an emergent form of privacy in the age of AI that ought to be recognized and studied?
-
-We share a philosophical and ethical basis for the intimate use case as an extension of or a witness to the self, or an interception to the becoming of self, map it to modern psychology and technological design, before comparing it with analogies like diaries. Lastly, we apply these analogies’ relevant law and regulations and attempt to contour the notion of Privacy of the Mind.
-</details>
-
-# 2025-2026 Postdoc at NYU Law ILI
 I am a research fellow at New York University's Information Law Institute, working with the [wonderful law people](https://www.law.nyu.edu/centers/ili/people) on innovation policy and information privacy law.
 
 I am resetting and seeing through pre-existing trains of thought. In particular, I am expanding on the safety impact both in theory (optimization -> privacy theory -> legal theory) and in practice (computer science->implementation->societal impact).
@@ -45,9 +19,26 @@ I am still working on auditing and regulatory possibilities for bringing meaning
 
 </details>
 
-Seeing that various issues labeled as "AI privacy" have become much less of a theoretical pursuit, I aim to bring impact of privacy technologies further into both regulation and actual use case.
 
-Remark: an interesting framing is that I work on *neartermist* *safety*. AI's potential to take away people's agency is readily evident in many parts of the world. While most of my peers work on scaling large models, I catastrophize large scale societal harm. I am somewhat ok with this label, because it motivates me to take grounded approaches in the lofty subject that is AI safety.
+</summary>
+
+# 2026 NYU Law: Privacy of the Mind
+<details>
+<summary markdown="1">>
+I am working on a paper with Nofar at NYU Law, where we make clear a new notion of privacy in the age of AI, grounded in both regulatory practice and computer science.
+
+Working title: <b>Privacy of the Mind: Emotional Processing, Confidentiality, and the Role of Tech and Law in AI-mediated Self</b>
+
+Talk to us about your thoughts!
+
+</summary>
+
+Having a chatbot mold their responses to you, ground you, fill in the blank, or otherwise reflect back your thoughts and feelings may sound dreary to some privacy scholars, but it is a force unstoppable. People increasingly use ChatGPT for emotional processing. This self-introspective process externalizes inner voice and outsources inner work, which until recently cannot be explicitly completed without the use of traditional instruments like personal diaries, trusted friends, or modern psychotherapists. Such an intimate activity is not always an individualistic endeavor, however, as institutions where we share our own intimate thoughts abound: confessions, circles, AA-meetings. What distinguishes diaries, friends, and therapists apart is a lack of intrusion of the Other. We may expect inner voice, when externalized, to still preserve a lack of judgment that allows for the flow of emotional expression.
+
+The widespread use of ChatGPT for emotional processing therefore may hint at a privacy relevance unseen before. We ask, is this an emergent form of privacy in the age of AI that ought to be recognized and studied?
+
+We share a philosophical and ethical basis for the intimate use case as an extension of or a witness to the self, or an interception to the becoming of self, map it to modern psychology and technological design, before comparing it with analogies like diaries. Lastly, we apply these analogies’ relevant law and regulations and attempt to contour the notion of Privacy of the Mind.
+</details>
 
 #  2025 Paper on AI Ethics and Society: Private Dataset Evaluations
 

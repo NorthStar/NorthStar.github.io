@@ -41,19 +41,25 @@ docs:
 
   - title: Home
     url: /
-  # title: Publications
-  # url: /publications/
+  
+  - title: Academic Artifacts
+    url: /publications/
+  
+  - title: Safety & Privacy
+    url: /safetyprivacy/
+
+  - title: Current Events
+    url: /currents/
+
 
   # title: Talks
   # url: /talks/
   - title: About
     url: /contact/
 
-  - title: Research
-    url: /bio/
+  # - title: Research
+  #   url: /bio/
   
-  - title: Projects
-    url: /projects/
 
 
 # - title: Community

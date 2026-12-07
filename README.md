@@ -1,5 +1,5 @@
-Hi! I am Mimee Xu, and I build infrastructure for the safety of large-scale models. I enjoy fixating on technical details and have a broad breadth of techniques that span systems, optimization, security & privacy, and regulations.
+Hi! I am Mimee Xu, and I build infrastructure for the safety of large-scale models. I enjoy fixating on technical details and have a broad breadth of techniques that span systems, optimization, security, and regulations.
 
-I recently finished my PhD from [NYU Courant](https://cims.nyu.edu/dynamic/), and I am currently a research fellow at [NYU Law ILI](https://www.law.nyu.edu/centers/ili). I was a research intern at Facebook AI Research and ByteDance Applied ML. Previously, I worked in industry on engineering and research with experiences at Google Chrome and Baidu Silicon Valley AI Labs where I deployed models for .
+I recently finished my PhD from [NYU Courant](https://cims.nyu.edu/dynamic/), and I am currently a research fellow at [NYU Law ILI](https://www.law.nyu.edu/centers/ili). I was a research intern at Facebook AI Research and ByteDance Applied ML. Previously, I worked in industry on engineering and research with experiences at Google Chrome and Baidu Silicon Valley AI Labs.
 
-This website is a collection of (human-written) ideas that attempts to linearize my intellectual and engineering pursuits. My professional bio is synthesized [here](bio).
+This website is a collection of (human-written) ideas that attempts to linearize my intellectual and engineering pursuits. You can jump to my academic [bio](/bio), [papers](/publications), and personal [X](x.com/mimeexu).
